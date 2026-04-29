@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ar\\VisualStudioProj\\SerwisRowerowyTesty\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{60FB9560-0B9C-4F85-B849-8562C17243C3}|Test1\\Test1.csproj|c:\\users\\ar\\visualstudioproj\\serwisrowerowytesty\\test1\\test1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60FB9560-0B9C-4F85-B849-8562C17243C3}|Test1\\Test1.csproj|solutionrelative:test1\\test1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C57ABA1A-F4CC-47BC-B547-9C257142FE34}|SerwisRowerowy.csproj|C:\\Users\\ar\\VisualStudioProj\\SerwisRowerowyTesty\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C57ABA1A-F4CC-47BC-B547-9C257142FE34}|SerwisRowerowy.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Test1.cs",
+              "DocumentMoniker": "C:\\Users\\ar\\VisualStudioProj\\SerwisRowerowyTesty\\Test1\\Test1.cs",
+              "RelativeDocumentMoniker": "Test1\\Test1.cs",
+              "ToolTip": "C:\\Users\\ar\\VisualStudioProj\\SerwisRowerowyTesty\\Test1\\Test1.cs",
+              "RelativeToolTip": "Test1\\Test1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T14:31:36.533Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ar\\VisualStudioProj\\SerwisRowerowyTesty\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\ar\\VisualStudioProj\\SerwisRowerowyTesty\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAIkBAAAAAAAAAAAswMEBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T22:29:17.982Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

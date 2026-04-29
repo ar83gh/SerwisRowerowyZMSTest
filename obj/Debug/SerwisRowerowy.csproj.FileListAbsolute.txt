@@ -1,0 +1,7 @@
+C:\Users\ar\VisualStudioProj\SerwisRowerowy\bin\Debug\SerwisRowerowy.exe.config
+C:\Users\ar\VisualStudioProj\SerwisRowerowy\bin\Debug\SerwisRowerowy.exe
+C:\Users\ar\VisualStudioProj\SerwisRowerowy\bin\Debug\SerwisRowerowy.pdb
+C:\Users\ar\VisualStudioProj\SerwisRowerowy\obj\Debug\SerwisRowerowy.csproj.AssemblyReference.cache
+C:\Users\ar\VisualStudioProj\SerwisRowerowy\obj\Debug\SerwisRowerowy.csproj.CoreCompileInputs.cache
+C:\Users\ar\VisualStudioProj\SerwisRowerowy\obj\Debug\SerwisRowerowy.exe
+C:\Users\ar\VisualStudioProj\SerwisRowerowy\obj\Debug\SerwisRowerowy.pdb
